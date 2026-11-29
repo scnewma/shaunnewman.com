@@ -1,5 +1,6 @@
 {
   "feeds": [
+    "https://makoism.com/rss/",
     "https://danluu.com/atom.xml",
     "https://fly.io/blog/feed.xml",
     "https://every.to/chain-of-thought/feed.xml",
